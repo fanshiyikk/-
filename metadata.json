@@ -1,0 +1,7 @@
+{
+  "name": "KK's Creative Sanctuary",
+  "description": "A sophisticated personal portfolio for the multidisciplinary artist KK, showcasing literary works, digital art, and photography.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
